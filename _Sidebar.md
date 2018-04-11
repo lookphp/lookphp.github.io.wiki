@@ -1,1 +1,1 @@
-虽然不是很懂MarkDown,但是觉得很厉害。
+No pains , no gains .
